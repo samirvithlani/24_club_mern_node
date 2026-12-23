@@ -1,0 +1,21 @@
+
+D:
+projects
+backend:
+cmd:
+npm init --y
+
+javascript:
+client side:
+
+server side run: compiler: node -->
+
+jdk: ---> jvm/jre ---> packages ->class -->methods
+node -->npm --> node_modules --> dist/build ---> functions
+npm:node package manager
+
+EXPRESS: node 
+
+
+es6 module : import
+common js module : require:
