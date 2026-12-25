@@ -47,3 +47,42 @@ express module node:
 
 
 npm i express
+
+
+2 diff tech communication: layer
+
+Java --> js
+java -->uniform resporce --> js
+java  -->url-->js
+java -->url --> js
+url : web page
+web page -->data  --> rest api
+
+data type:
+dict,ArrayLine,array json -->
+
+pytho -->dict -->js ??
+common ground..
+
+XML -->protocal based.. SOAP api...
+json --> rest apis
+
+full stack dev:
+Backedn ---> data send...
+frontend ->data display
+
+www.royaltec.com/user : 
+request methods:
+url : rm bind:
+
+backend
+
+GET:send frontend backend dev will create GET request metjo
+POST: fetch data from frontend and save to database
+PUT:UPDATE
+DELETE:DELETE
+
+
+
+devtools:
+npm i nodemon -g
