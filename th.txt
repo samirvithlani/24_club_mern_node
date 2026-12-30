@@ -144,3 +144,12 @@ npm i nodemon -g
 server.req app.js ->routes --->controllers[models] -->response
 
 
+
+mongodb database:
+orm framework:
+object relational mapping:
+mongodb package:
+mongoose package:orm
+
+
+
